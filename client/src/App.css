@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background-color: red;
+  outline: none;
+  padding: 0.5rem;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  min-width: 100px;
+
+  &:hover {
+    cursor: pointer;
+    opacity: 0.8;
+  }
+}
+
+
+button.danger {
+  background-color: red;
+}
+
+button.success {
+  background-color: green;
+}
+
+button.outlined {
+  background-color: white;
+  color: black;
+  border: 1px solid #ccc;
+}
+
+.dialog {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.711);
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .dialog-content {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2rem;
+    border-radius: 10px;
+
+    font-size: large;
+
+    .actions {
+      display: flex;
+      gap: 1rem
+    }
+  }
+}
+
+input {
+  padding: 0.5rem 1rem;
+  min-width: 400px;
+  outline: none;
+  border: 1px solid #ccc;
+
+  &:focus {
+    border: 1px solid #000;
+  }
+}

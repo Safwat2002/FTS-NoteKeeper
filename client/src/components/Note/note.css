@@ -1,0 +1,16 @@
+.note{
+    background-color: #eee;
+    padding:1rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+
+    .id{
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    
+}
