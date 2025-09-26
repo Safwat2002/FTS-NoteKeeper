@@ -14,7 +14,5 @@ export function useFetch(path) {
             .finally(() => setLoading(false))
     }, [path])
 
-    useEffect(()=>console.log(data), [data])
-
     return [data, error, loading, setData]
 }

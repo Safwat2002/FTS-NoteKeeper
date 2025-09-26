@@ -15,7 +15,6 @@ export default function Notes() {
     const [showAddNote, setShowAddNote] = useState(false)
     const [toBeDeletedId, setToBeDeletedId] = useState(null);
     const [toBeUpdated, setToBeUpdated] = useState(null);
-    const timer = useRef(null);
 
     const handleDeleteNote = (id) => {
         setShowDeleteConfirm(true);
@@ -33,10 +32,6 @@ export default function Notes() {
             setShowDeleteConfirm(false);
         }
     }
-
-    useEffect(()=>{
-        console.log(toBeUpdated)
-    }, [toBeUpdated])
 
     return (
         <div className='notes'>
